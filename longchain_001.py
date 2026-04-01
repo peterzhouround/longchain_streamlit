@@ -18,4 +18,4 @@ def get_response(prompt, api_key):
 
 if __name__ == "__main__":
 
-    print(get_response("请python 1-100的输出", "sk-9ffbf401d40a437ab76b01385b53a1e7"))
+    print(get_response("请python 1-100的输出", "api_key"))
